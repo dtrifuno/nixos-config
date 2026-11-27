@@ -28,6 +28,14 @@
     enable = true;
     alsa.enable = true;
     pulse.enable = true;
+    # The X11 bell module segfaults PipeWire 1.6.6 whenever Xwayland exits
+    # (sway runs it lazily with -terminate), which leaves Chromium with no
+    # audio devices. The bell is only for legacy X apps, so turn it off.
+    extraConfig.pipewire."99-disable-x11-bell" = {
+      "context.properties" = {
+        "module.x11.bell" = false;
+      };
+    };
   };
 
   xdg.portal = {
