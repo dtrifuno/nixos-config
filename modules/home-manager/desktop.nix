@@ -494,6 +494,7 @@ in
   programs.vscodium = {
     enable = true;
     package = unstable-pkgs.vscodium;
+    mutableExtensionsDir = false;
     profiles.default = {
       userSettings = {
         "terminal.integrated.profiles.linux" = {

@@ -52,8 +52,8 @@ in
         {
           name = "cucumber-official";
           publisher = "CucumberOpen";
-          version = "1.11.0";
-          sha256 = "sha256-+fq9ramZCHtXpu/JhxsoSiVD3usQAY03L+msPFZC07c=";
+          version = "1.12.1";
+          sha256 = "sha256-IRpRYm0fjBm2hBJLywDAoiPvg5mL+ZqmfvIZ7ZNBVuo=";
         }
       ];
     };
