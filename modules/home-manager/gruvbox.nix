@@ -203,8 +203,10 @@ in
   };
 
   programs.opencode = {
-    tui = {
-      theme = "gruvbox";
+    cli = {
+      theme = {
+        name = "gruvbox";
+      };
     };
   };
 }

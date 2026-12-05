@@ -11,9 +11,19 @@ let
 
   has_battery = hostname == "blue-note";
 
+  allowUnfree = import ../nixos/unfree-predicate.nix {
+    inherit (pkgs) lib;
+  };
+
   unstable-pkgs = import inputs.nixpkgs-unstable {
     inherit (pkgs.stdenv.hostPlatform) system;
-    config.allowUnfree = pkgs.config.allowUnfree;
+
+    config = {
+      allowUnfreePredicate = allowUnfree;
+      permittedInsecurePackages = [
+        "firefox-esr-140-bin-unwrapped-140.17.0esr"
+      ];
+    };
   };
 in
 {
@@ -23,12 +33,12 @@ in
     mako
     nemo
     vlc
-    zotero
+    unstable-pkgs.zotero
     grim
     sway-contrib.grimshot
     wl-clipboard
     meld
-    (pkgs.fooyin.override { libvgm = null; })
+    fooyin
     imagemagick
     filezilla
     typst
@@ -36,6 +46,7 @@ in
   ];
 
   home.pointerCursor = {
+    enable = true;
     name = "Adwaita";
     package = pkgs.adwaita-icon-theme;
     size = 24;
