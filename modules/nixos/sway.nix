@@ -14,6 +14,10 @@
 
   security.polkit.enable = true;
 
+  # the swaybar bluetooth block opens blueman-manager on click
+  hardware.bluetooth.enable = true;
+  services.blueman.enable = true;
+
   services.gnome.gnome-keyring.enable = true;
   security.pam.services = {
     waylock.enableGnomeKeyring = true;

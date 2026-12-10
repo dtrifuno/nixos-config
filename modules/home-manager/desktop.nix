@@ -377,7 +377,7 @@ in
           }
           {
             block = "bluetooth";
-            mac = "D7:91:0E:87:EE:00";
+            mac = "D7:91:0E:87:EE:03";
             format = " $icon";
             disconnected_format = " $icon";
             click = [{
