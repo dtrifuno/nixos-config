@@ -6,7 +6,7 @@ let
 
   sway_kb_identifier = {
     blue-note = "1:1:AT_Translated_Set_2_keyboard";
-    birdland = "5426:101:Razer_Razer_Basilisk_Essential";
+    birdland = "5426:521:Razer_Razer_BlackWidow_Tournament_Edition_Chroma";
   }.${hostname} or "1:1:AT_Translated_Set_2_keyboard";
 
   has_battery = hostname == "blue-note";
