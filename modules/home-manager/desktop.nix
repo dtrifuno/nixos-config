@@ -43,6 +43,7 @@ in
     filezilla
     typst
     tinymist
+    pavucontrol
   ];
 
   home.pointerCursor = {
